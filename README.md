@@ -2,7 +2,7 @@
 
 # Hi, I'm Akshith Kasimsetty 👋
 
-### B.Tech in Chemical Engineering · IIT (BHU) Varanasi
+### B.Tech · IIT (BHU) Varanasi
 
 **Machine Learning · Generative AI and LLM Agents · Recommender Systems · NLP · Information Retrieval**
 
